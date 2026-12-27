@@ -45,7 +45,7 @@ works without either. Release agents include .NET, so you do not need to install
 
 | Platform | Download | Run |
 |----------|----------|-----|
-| **Windows x64** | [`PhoneBox-win-x64.7z`](../../releases) | Run installer → launch PhoneBox |
+| **Windows x64** | [PhoneBox-win-x64.7z](../../releases) | Run installer → launch PhoneBox |
 | **Linux x64** | [PhoneBox-Linux-x64.run](../../releases) | `chmod +x` → run installer |
 
 For **Windows 10/11 x64**, without a terminal:
